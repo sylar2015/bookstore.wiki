@@ -8,5 +8,7 @@ also will look forward to study SpringSide framework:https://github.com/springsi
 Step:
 
 1.clone the project into local disk.
+
 2.make sure the mysql is installed.Soon I'll change to H2 database.
+
 3.use 'mvn jetty:run' to start jetty server.
